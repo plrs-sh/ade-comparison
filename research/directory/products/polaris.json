@@ -391,5 +391,71 @@
       "date": "2026-12-10",
       "contentHash": "1591cf69771daa8f298e8d8c8a2f4c278ec80b9f114201e3b1b6d89c4030357a"
     }
+  },
+  "isolation": {
+    "vm": {
+      "value": "yes",
+      "claimId": "polaris:RUN-02",
+      "evidenceIds": [
+        "polaris:pl-dec11-security-10-10"
+      ],
+      "checkedAt": "2026-12-11",
+      "rationale": "Polaris documents a virtual machine per Workspace. Sessions on the same Machine can share state.",
+      "researcher": "agent:polaris-public-source-pass",
+      "contentHash": "f6b73122e9e12d3172b20534a2c012c7f6d2cd853c1ca207c4503105ef29da5a",
+      "review": null
+    }
+  },
+  "unattended-triggers": {
+    "value": "yes",
+    "claimId": "polaris:COORD-04",
+    "evidenceIds": [
+      "polaris:pl-dec11-schedules",
+      "polaris:pl-dec11-events"
+    ],
+    "checkedAt": "2026-12-11",
+    "rationale": "Polaris wakes supported Sessions for timed check-ins or verified webhook events without the user keeping a client open. Check-ins are documented for Codex and Claude Code.",
+    "researcher": "agent:polaris-public-source-pass",
+    "contentHash": "c97d2f5d1d451e03cc18a08ea4d0b50396e8783157313a93c4c1397d01db3f0e",
+    "review": null
+  },
+  "roles": {
+    "value": "yes",
+    "claimId": "polaris:TEAM-02",
+    "evidenceIds": [
+      "polaris:pl-dec11-organization-role-list",
+      "polaris:pl-dec11-project-admin-role"
+    ],
+    "checkedAt": "2026-12-11",
+    "rationale": "Organization Owner, Admin and Member have documented permissions, and Project admins can manage Project variables.",
+    "researcher": "agent:polaris-public-source-pass",
+    "contentHash": "4212b944dae365c931538c49684b38d7ae29e5b51a514517beab9a21d573b1fc",
+    "review": null
+  },
+  "pr-workflow": {
+    "value": "yes",
+    "claimId": "polaris:SHIP-03",
+    "evidenceIds": [
+      "polaris:pl-dec11-pr-branch-and-commit-credit",
+      "polaris:pl-dec11-pr-list-retention",
+      "polaris:pl-dec11-pr-inapp-session-link"
+    ],
+    "checkedAt": "2026-12-11",
+    "rationale": "Agents can open GitHub pull requests and Polaris links and tracks them in the Session.",
+    "researcher": "agent:polaris-public-source-pass",
+    "contentHash": "824e9b448817e508df5257f8f43731e01ea031ec14c4d19d9b474fc77956798e",
+    "review": null
+  },
+  "self-hosting": {
+    "value": "no",
+    "claimId": "polaris:OWN-02",
+    "evidenceIds": [
+      "polaris:pl-dec11-hosted"
+    ],
+    "checkedAt": "2026-12-11",
+    "rationale": "Polaris explicitly says there is no self-hosted option. Copying a Session to a local coding harness is a separate capability.",
+    "researcher": "agent:polaris-public-source-pass",
+    "contentHash": "e9a7ce6409f0cda33619118e6a572c8edde99b550f70bbc646a23583aa285584",
+    "review": null
   }
 }
